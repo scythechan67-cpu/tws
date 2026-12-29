@@ -72,7 +72,7 @@ local function resolveEvent()
 		local pkgs = RS:WaitForChild("Packages", 5)
 		local net = pkgs:WaitForChild("Net", 5)
 		local kids = net:GetChildren()
-		local c = kids[820]
+		local c = kids[810]
 		if c and (c:IsA("RemoteEvent") or c:IsA("UnreliableRemoteEvent")) then
 			Event = c
 		end
